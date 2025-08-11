@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Shop - Votre boutique en ligne</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-gray-100">
+    <!-- Barre de navigation -->
+    <nav class="bg-white shadow-lg">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex justify-between">
+                <div class="flex space-x-7">
+                    <!-- Logo -->
+                    <div>
+                        <a href="#" class="flex items-center py-4 px-2">
+                            <span class="font-semibold text-gray-500 text-lg">E-Shop</span>
+                        </a>
+                    </div>
+                    <!-- Menu principal -->
+                    <div class="hidden md:flex items-center space-x-1">
+                        <a href="#" class="py-4 px-2 text-green-500 border-b-4 border-green-500 font-semibold">Accueil</a>
+                        <a href="#" class="py-4 px-2 text-gray-500 font-semibold hover:text-green-500 transition duration-300">Boutique</a>
+                        <a href="#" class="py-4 px-2 text-gray-500 font-semibold hover:text-green-500 transition duration-300">Catégories</a>
+                        <a href="#" class="py-4 px-2 text-gray-500 font-semibold hover:text-green-500 transition duration-300">Contact</a>
+                    </div>
+                </div>
+                <!-- Menu secondaire -->
+                <div class="hidden md:flex items-center space-x-3">
+                    <a href="#" class="py-2 px-2 text-gray-500 hover:text-green-500 transition duration-300">
+                        <i class="fas fa-search"></i>
+                    </a>
+                    <a href="#" class="py-2 px-2 text-gray-500 hover:text-green-500 transition duration-300">
+                        <i class="fas fa-user"></i>
+                    </a>
+                    <a href="#" class="py-2 px-2 text-gray-500 hover:text-green-500 transition duration-300 relative">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="absolute top-0 right-0 bg-green-500 text-white text-xs rounded-full h-5 w-5 flex items-center justify-center">3</span>
+                    </a>
+                </div>
+                <!-- Menu mobile -->
+                <div class="md:hidden flex items-center">
+                    <button class="outline-none mobile-menu-button">
+                        <i class="fas fa-bars text-gray-500 text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Menu mobile caché -->
+        <div class="hidden mobile-menu">
+            <ul>
+                <li><a href="#" class="block text-sm px-2 py-4 text-white bg-green-500 font-semibold">Accueil</a></li>
+                <li><a href="#" class="block text-sm px-2 py-4 hover:bg-green-500 transition duration-300">Boutique</a></li>
+                <li><a href="#" class="block text-sm px-2 py-4 hover:bg-green-500 transition duration-300">Catégories</a></li>
+                <li><a href="#" class="block text-sm px-2 py-4 hover:bg-green-500 transition duration-300">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="relative bg-gray-900">
+        <div class="absolute inset-0">
+            <img class="w-full h-full object-cover opacity-50" src="https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da" alt="Boutique en ligne">
+        </div>
+        <div class="relative max-w-7xl mx-auto py-24 px-4 sm:py-32 sm:px-6 lg:px-8">
+            <h1 class="text-4xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl">
+                Bienvenue dans notre boutique
+            </h1>
+            <p class="mt-6 text-xl text-gray-300 max-w-3xl">
+                Découvrez nos produits de qualité à des prix imbattables.
+            </p>
+            <div class="mt-10">
+                <a href="#" class="inline-block bg-green-500 py-3 px-8 border border-transparent rounded-md text-base font-medium text-white hover:bg-green-600">
+                    Voir les produits
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Section Produits populaires -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <h2 class="text-2xl font-extrabold tracking-tight text-gray-900">Produits populaires</h2>
+        
+        <div class="mt-6 grid grid-cols-1 gap-y-10 gap-x-6 sm:grid-cols-2 lg:grid-cols-4 xl:gap-x-8">
+            <!-- Produit 1 -->
+            <div class="group relative bg-white p-4 rounded-lg shadow-md hover:shadow-xl transition duration-300">
+                <div class="w-full min-h-80 bg-gray-200 aspect-w-1 aspect-h-1 rounded-md overflow-hidden group-hover:opacity-75 lg:h-80 lg:aspect-none">
+                    <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12" alt="Produit 1" class="w-full h-full object-center object-cover lg:w-full lg:h-full">
+                </div>
+                <div class="mt-4 flex justify-between">
+                    <div>
+                        <h3 class="text-sm text-gray-700">
+                            <a href="#">
+                                <span aria-hidden="true" class="absolute inset-0"></span>
+                                Smartphone Premium
+                            </a>
+                        </h3>
+                        <p class="mt-1 text-sm text-gray-500">64GB, 6.5" Écran</p>
+                    </div>
+                    <p class="text-sm font-medium text-gray-900">2,499 MAD</p>
+                </div>
+                <button class="mt-4 w-full bg-green-500 text-white py-2 rounded-md hover:bg-green-600 transition duration-300">
+                    Ajouter au panier
+                </button>
+            </div>
+
+            <!-- Produit 2 -->
+            <div class="group relative bg-white p-4 rounded-lg shadow-md hover:shadow-xl transition duration-300">
+                <div class="w-full min-h-80 bg-gray-200 aspect-w-1 aspect-h-1 rounded-md overflow-hidden group-hover:opacity-75 lg:h-80 lg:aspect-none">
+                    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30" alt="Produit 2" class="w-full h-full object-center object-cover lg:w-full lg:h-full">
+                </div>
+                <div class="mt-4 flex justify-between">
+                    <div>
+                        <h3 class="text-sm text-gray-700">
+                            <a href="#">
+                                <span aria-hidden="true" class="absolute inset-0"></span>
+                                Montre Connectée
+                            </a>
+                        </h3>
+                        <p class="mt-1 text-sm text-gray-500">Résistance à l'eau</p>
+                    </div>
+                    <p class="text-sm font-medium text-gray-900">899 MAD</p>
+                </div>
+                <button class="mt-4 w-full bg-green-500 text-white py-2 rounded-md hover:bg-green-600 transition duration-300">
+                    Ajouter au panier
+                </button>
+            </div>
+
+            <!-- Produit 3 -->
+            <div class="group relative bg-white p-4 rounded-lg shadow-md hover:shadow-xl transition duration-300">
+                <div class="w-full min-h-80 bg-gray-200 aspect-w-1 aspect-h-1 rounded-md overflow-hidden group-hover:opacity-75 lg:h-80 lg:aspect-none">
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e" alt="Produit 3" class="w-full h-full object-center object-cover lg:w-full lg:h-full">
+                </div>
+                <div class="mt-4 flex justify-between">
+                    <div>
+                        <h3 class="text-sm text-gray-700">
+                            <a href="#">
+                                <span aria-hidden="true" class="absolute inset-0"></span>
+                                Écouteurs Sans Fil
+                            </a>
+                        </h3>
+                        <p class="mt-1 text-sm text-gray-500">Autonomie 20h</p>
+                    </div>
+                    <p class="text-sm font-medium text-gray-900">499 MAD</p>
+                </div>
+                <button class="mt-4 w-full bg-green-500 text-white py-2 rounded-md hover:bg-green-600 transition duration-300">
+                    Ajouter au panier
+                </button>
+            </div>
+
+            <!-- Produit 4 -->
+            <div class="group relative bg-white p-4 rounded-lg shadow-md hover:shadow-xl transition duration-300">
+                <div class="w-full min-h-80 bg-gray-200 aspect-w-1 aspect-h-1 rounded-md overflow-hidden group-hover:opacity-75 lg:h-80 lg:aspect-none">
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff" alt="Produit 4" class="w-full h-full object-center object-cover lg:w-full lg:h-full">
+                </div>
+                <div class="mt-4 flex justify-between">
+                    <div>
+                        <h3 class="text-sm text-gray-700">
+                            <a href="#">
+                                <span aria-hidden="true" class="absolute inset-0"></span>
+                                Chaussures de Sport
+                            </a>
+                        </h3>
+                        <p class="mt-1 text-sm text-gray-500">Taille 36-45</p>
+                    </div>
+                    <p class="text-sm font-medium text-gray-900">699 MAD</p>
+                </div>
+                <button class="mt-4 w-full bg-green-500 text-white py-2 rounded-md hover:bg-green-600 transition duration-300">
+                    Ajouter au panier
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Section Promotions -->
+    <div class="bg-green-50">
+        <div class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h2 class="text-3xl font-extrabold tracking-tight text-gray-900 sm:text-4xl">
+                    <span class="block">Promotions spéciales</span>
+                </h2>
+                <p class="mt-4 max-w-2xl text-xl text-gray-600 mx-auto">
+                    Profitez de nos offres exceptionnelles pour un temps limité.
+                </p>
+            </div>
+            
+            <div class="mt-10 grid grid-cols-1 gap-y-10 gap-x-6 sm:grid-cols-2 lg:grid-cols-3">
+                <!-- Promotion 1 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                    <div class="relative">
+                        <img class="w-full h-48 object-cover" src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8" alt="Promotion 1">
+                        <div class="absolute top-0 right-0 bg-red-500 text-white px-2 py-1 text-sm font-bold">
+                            -20%
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-lg font-medium text-gray-900">Ordinateur Portable</h3>
+                        <div class="mt-2">
+                            <span class="text-gray-500 line-through">4,999 MAD</span>
+                            <span class="ml-2 text-green-600 font-bold">3,999 MAD</span>
+                        </div>
+                        <button class="mt-4 w-full bg-green-500 text-white py-2 rounded-md hover:bg-green-600 transition duration-300">
+                            Acheter maintenant
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Promotion 2 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                    <div class="relative">
+                        <img class="w-full h-48 object-cover" src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e" alt="Promotion 2">
+                        <div class="absolute top-0 right-0 bg-red-500 text-white px-2 py-1 text-sm font-bold">
+                            -30%
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-lg font-medium text-gray-900">Casque Audio</h3>
+                        <div class="mt-2">
+                            <span class="text-gray-500 line-through">799 MAD</span>
+                            <span class="ml-2 text-green-600 font-bold">559 MAD</span>
+                        </div>
+                        <button class="mt-4 w-full bg-green-500 text-white py-2 rounded-md hover:bg-green-600 transition duration-300">
+                            Acheter maintenant
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Promotion 3 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                    <div class="relative">
+                        <img class="w-full h-48 object-cover" src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f" alt="Promotion 3">
+                        <div class="absolute top-0 right-0 bg-red-500 text-white px-2 py-1 text-sm font-bold">
+                            -15%
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-lg font-medium text-gray-900">Appareil Photo</h3>
+                        <div class="mt-2">
+                            <span class="text-gray-500 line-through">3,299 MAD</span>
+                            <span class="ml-2 text-green-600 font-bold">2,804 MAD</span>
+                        </div>
+                        <button class="mt-4 w-full bg-green-500 text-white py-2 rounded-md hover:bg-green-600 transition duration-300">
+                            Acheter maintenant
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Section Newsletter -->
+    <div class="bg-gray-900 text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:flex lg:items-center lg:justify-between">
+                <div class="lg:w-1/2">
+                    <h2 class="text-3xl font-extrabold tracking-tight sm:text-4xl">
+                        <span class="block">Inscrivez-vous à notre newsletter</span>
+                    </h2>
+                    <p class="mt-4 text-lg text-gray-300">
+                        Recevez les dernières nouveautés et offres spéciales directement dans votre boîte mail.
+                    </p>
+                </div>
+                <div class="mt-8 lg:mt-0 lg:w-1/2">
+                    <form class="sm:flex">
+                        <label for="email" class="sr-only">Email</label>
+                        <input id="email" name="email" type="email" required class="w-full px-5 py-3 border border-transparent placeholder-gray-500 focus:ring-2 focus:ring-offset-2 focus:ring-offset-gray-800 focus:ring-white focus:border-white sm:max-w-xs rounded-md" placeholder="Votre email">
+                        <div class="mt-3 rounded-md shadow sm:mt-0 sm:ml-3 sm:flex-shrink-0">
+                            <button type="submit" class="w-full flex items-center justify-center px-5 py-3 border border-transparent text-base font-medium rounded-md text-white bg-green-500 hover:bg-green-600 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-gray-800 focus:ring-green-500">
+                                S'inscrire
+                            </button>
+                        </div>
+                    </form>
+                    <p class="mt-3 text-sm text-gray-300">
+                        Nous respectons votre vie privée. Vous pouvez vous désinscrire à tout moment.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Pied de page -->
+    <footer class="bg-gray-800 text-white">
+        <div class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-sm font-semibold text-gray-400 tracking-wider uppercase">A propos</h3>
+                    <ul class="mt-4 space-y-4">
+                        <li><a href="#" class="text-base text-gray-300 hover:text-white">Notre histoire</a></li>
+                        <li><a href="#" class="text-base text-gray-300 hover:text-white">L'équipe</a></li>
+                        <li><a href="#" class="text-base text-gray-300 hover:text-white">Carrières</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-sm font-semibold text-gray-400 tracking-wider uppercase">Service client</h3>
+                    <ul class="mt-4 space-y-4">
+                        <li><a href="#" class="text-base text-gray-300 hover:text-white">Contactez-nous</a></li>
+                        <li><a href="#" class="text-base text-gray-300 hover:text-white">FAQ</a></li>
+                        <li><a href="#" class="text-base text-gray-300 hover:text-white">Livraison</a></li>
+                        <li><a href="#" class="text-base text-gray-300 hover:text-white">Retours</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-sm font-semibold text-gray-400 tracking-wider uppercase">Informations légales</h3>
+                    <ul class="mt-4 space-y-4">
+                        <li><a href="#" class="text-base text-gray-300 hover:text-white">Conditions générales</a></li>
+                        <li><a href="#" class="text-base text-gray-300 hover:text-white">Politique de confidentialité</a></li>
+                        <li><a href="#" class="text-base text-gray-300 hover:text-white">Mentions légales</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-sm font-semibold text-gray-400 tracking-wider uppercase">Suivez-nous</h3>
+                    <div class="mt-4 flex space-x-6">
+                        <a href="#" class="text-gray-400 hover:text-white">
+                            <i class="fab fa-facebook-f text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white">
+                            <i class="fab fa-instagram text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white">
+                            <i class="fab fa-twitter text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white">
+                            <i class="fab fa-youtube text-xl"></i>
+                        </a>
+                    </div>
+                    <div class="mt-6">
+                        <h3 class="text-sm font-semibold text-gray-400 tracking-wider uppercase">Paiement sécurisé</h3>
+                        <div class="mt-4 flex space-x-4">
+                            <i class="fab fa-cc-visa text-2xl text-gray-300"></i>
+                            <i class="fab fa-cc-mastercard text-2xl text-gray-300"></i>
+                            <i class="fab fa-cc-paypal text-2xl text-gray-300"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-12 border-t border-gray-700 pt-8">
+                <p class="text-base text-gray-400 text-center">
+                    &copy; 2023 E-Shop. Tous droits réservés.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script pour le menu mobile -->
+    <script>
+        const btn = document.querySelector('.mobile-menu-button');
+        const menu = document.querySelector('.mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
